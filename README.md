@@ -50,7 +50,3 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=oguzhan-ozi&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oguzhan-ozi&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
-
-### 🎸 Outside of Code
-
-🪕 Playing bağlama · 🎬 Films (*Whiplash*, *Gattaca*) · 🎮 League of Legends
