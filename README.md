@@ -1,29 +1,56 @@
-<h1 align="center">Hi 👋, I'm Oguzhan</h1>
-<h3 align="center">A passionate developer from Turkey 🇹🇷</h3>
+<h1 align="center">Hi 👋, I'm Oğuzhan</h1>
+<h3 align="center">Computer Programming student · Backend & systems enthusiast from Türkiye 🇹🇷</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=oguzhan-ozi&label=Profile%20views&color=0e75b6&style=flat" alt="oguzhan-ozi" />
+  <img src="https://komarev.com/ghpvc/?username=oguzhan-ozi&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
 </p>
+
+---
 
 ### 👨‍💻 About Me
 
-- 🌱 I'm currently learning and growing in the software development field
-- 💬 Ask me about anything tech related, I'm happy to help
-- 📫 How to reach me: oguzhan.arsln3461@protonmail.com
+- 🎓 Computer Programming student at **Haliç University**, Istanbul
+- ⚙️ Focused on **backend architecture**, **database design** and **system architecture**
+- 🖥️ Building desktop apps with **C# / Windows Forms** and deploying web projects on **Ubuntu + Nginx + PM2**
+- 🐧 Daily driver: **Linux (EndeavourOS)**, with a soft spot for lightweight, resource-efficient setups
+- 📫 Reach me: [oguzhan.arsln3461@protonmail.com](mailto:oguzhan.arsln3461@protonmail.com)
 
-### 🌱 Currently Learning:
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="java" width="40" height="40"/>
+### 🚀 Projects
+
+- ✈️ **SkyFocus**: a Pomodoro study app where you pick a flight ticket and a 3D plane flies the real route while you focus
+- 📚 **MODers**: a study and exam tracking platform for students and teachers, with a built-in AI assistant (MOZeka)
+- 💸 **Income & Expense Tracker**: a C# Windows Forms desktop app for personal finance
+
+### 🛠️ Tech Stack
+
+**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cs,java,js,mysql" />
 </p>
 
-### 📚 Planning to Learn:
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="html5" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="css3" width="40" height="40"/><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-    
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="sql" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
+**Backend & Infrastructure**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nginx,ubuntu,linux,arch" />
 </p>
+
+**Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,netlify" />
+</p>
+
+### 🌱 Currently Working On
+
+- Getting deeper into **C** and data structures
+- Building REST APIs with **Node.js** and **SQL**
+- Self-hosting and **Linux server** administration
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=oguzhan-ozi&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oguzhan-ozi&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+### 🎸 Outside of Code
+
+🪕 Playing bağlama · 🎬 Films (*Whiplash*, *Gattaca*) · 🎮 League of Legends
